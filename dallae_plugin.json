@@ -1,0 +1,8 @@
+{
+  "name": "ColorScrap",
+  "version": "1.0.0.1",
+  "cmd": "ColorScrap.exe",
+  "description": "화면 색상 캡처 + 브라우저 링크 저장 팔레트",
+  "actions": ["run", "stop"],
+  "data_endpoint": null
+}
